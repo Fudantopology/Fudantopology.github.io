@@ -86,7 +86,7 @@ their connections with amenability and soficity.
 
   Oct. 29th., Thursday 13 - 15.
 
-  Place:
+  Place: SCMS 106
 
   Title: Vanishing L2-Betti numbers, coherence and virtual fibring.
 
@@ -142,7 +142,7 @@ their connections with amenability and soficity.
 
   Time: 16:30 - 17:30
 
-  Place: 
+  Place: SCMS 106
 
   Title: Flows and foliations on 3-manifolds: An overview
 
@@ -152,6 +152,19 @@ their connections with amenability and soficity.
    Thurston's program, as well as discussing some more current research directions.
 
 - Dec. 11 Xiaoyu Xu, Peking University
+
+  Time: 15:30 - 17:30
+
+  Place:
+
+  Title: Profinite rigidity in 3-dimensional hyperbolic geometry
+
+  Abstract: A finitely generated group is profinitely rigid among a class of finitely generated groups if it can be
+   distinguished among this class by its set of finite quotient groups. In this talk, I will introduce a profinite
+  version of Mostow rigidity in 3-dimensional hyperbolic geometry. Namely, lattices in PSL(2,C) are profinitely rigid
+   among themselves. I will explain both geometric and algebraic perspectives on this result and explain how they are
+  related. Ingredients of this talk include pseudo-Anosov flows and deformations of hyperbolic structures on the geometric
+   side, and representation theoretical methods, especially character varieties, on the algebraic side.
 
 - Dec. 18 Zhipeng Duan, Nanjing Normal University
 
