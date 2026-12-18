@@ -166,9 +166,6 @@ their connections with amenability and soficity.
   related. Ingredients of this talk include pseudo-Anosov flows and deformations of hyperbolic structures on the geometric
    side, and representation theoretical methods, especially character varieties, on the algebraic side.
 
-- Dec. 18 Zhipeng Duan, Nanjing Normal University
-
-- Dec. 25
 
 
 
